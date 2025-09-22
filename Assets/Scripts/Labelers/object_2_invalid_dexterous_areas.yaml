@@ -1,0 +1,134 @@
+obj_018_plum:
+  - 
+    grasp: empty
+    x: empty
+    y: empty
+    z: empty
+
+obj_029_plate:
+  - 
+    grasp: empty
+    x: empty
+    y: empty
+    z: empty
+
+obj_031_spoon: 
+  - 
+    grasp: empty
+    x: empty
+    y: empty
+    z: empty
+
+obj_033_spatula: 
+  - 
+    grasp: lateralno3-right
+    x: +
+    y: empty
+    z: +
+  - 
+    grasp: lateralno3-left 
+    x: '-'
+    y: empty
+    z: '-'
+
+obj_048_hammer:
+  - 
+    grasp: empty
+    x: empty
+    y: empty
+    z: empty
+
+obj_055_baseball:
+  - 
+    grasp: empty
+    x: empty
+    y: empty
+    z: empty
+
+obj_000002:
+  - 
+    grasp: powerno3-left
+    x: '-'
+    y: empty
+    z: +
+  - 
+    grasp: powerno3-right
+    x: +
+    y: empty
+    z: '-'
+
+obj_000005:
+  - 
+    grasp: powerno3-left
+    x: '-'
+    y: empty
+    z: '-'
+  - 
+    grasp: powerno3-right
+    x: +
+    y: empty
+    z: +
+
+obj_000009:   
+  -
+    grasp: powerno3-left
+    x: -x
+    y: empty
+    z: -z
+  - 
+    grasp: powerno3-right
+    x: +x
+    y: empty
+    z: +z
+
+obj_000010:   
+  - 
+    grasp: empty
+    x: empty
+    y: empty
+    z: empty
+
+obj_000011:
+  - 
+    grasp: lateralno3
+    x: '-'
+    y: empty
+    z: '-'
+
+obj_000012:
+  - 
+    grasp: powerno3-right
+    x: '-'
+    y: empty
+    z: '-'
+  - 
+    grasp: powerno3-left
+    x: +
+    y: empty
+    z: +
+
+obj_000014:
+  - 
+    grasp: pinch3
+    x: '-'
+    y: empty
+    z: '-'
+  - 
+    grasp: powerno3-right
+    x: +
+    y: empty
+    z: +
+
+obj_000017:
+  -   
+    grasp: lateralno3
+    x: '-'
+    y: empty
+    z: +
+
+obj_000018:
+  - 
+    grasp: empty
+    x: empty
+    y: empty
+    z: empty

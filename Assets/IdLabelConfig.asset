@@ -1,0 +1,176 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f09f279848e42cea259348b13bce4c5, type: 3}
+  m_Name: IdLabelConfig
+  m_EditorClassIdentifier: 
+  m_LabelEntries:
+  - label: obj_000005_powerno3-left
+    id: 1
+    hierarchyRelation: 0
+  - label: 055_baseball_objpart
+    id: 2
+    hierarchyRelation: 0
+  - label: obj_000002_powerno3-top
+    id: 3
+    hierarchyRelation: 0
+  - label: obj_000009_objpart
+    id: 4
+    hierarchyRelation: 0
+  - label: 048_hammer_lateralno3
+    id: 5
+    hierarchyRelation: 0
+  - label: obj_000014_powerno3-top
+    id: 6
+    hierarchyRelation: 0
+  - label: obj_000002_objpart
+    id: 7
+    hierarchyRelation: 0
+  - label: obj_000017_pinchno3
+    id: 8
+    hierarchyRelation: 0
+  - label: 048_hammer_objpart
+    id: 9
+    hierarchyRelation: 0
+  - label: obj_000011_lateralno3
+    id: 10
+    hierarchyRelation: 0
+  - label: obj_000017_lateralno3
+    id: 11
+    hierarchyRelation: 0
+  - label: obj_000002_powerno3-right
+    id: 12
+    hierarchyRelation: 0
+  - label: obj_000002_powerno3-left
+    id: 13
+    hierarchyRelation: 0
+  - label: 055_baseball_powerno3
+    id: 14
+    hierarchyRelation: 0
+  - label: obj_000009_powerno3-left
+    id: 15
+    hierarchyRelation: 0
+  - label: obj_000005_pinch3
+    id: 16
+    hierarchyRelation: 0
+  - label: obj_000010_pinchno3
+    id: 17
+    hierarchyRelation: 0
+  - label: obj_000014_objpart
+    id: 18
+    hierarchyRelation: 0
+  - label: 033_spatula_lateralno3-left
+    id: 19
+    hierarchyRelation: 0
+  - label: obj_000017_objpart
+    id: 20
+    hierarchyRelation: 0
+  - label: obj_000009_powerno3-bottom
+    id: 21
+    hierarchyRelation: 0
+  - label: obj_000014_powerno3-right
+    id: 22
+    hierarchyRelation: 0
+  - label: 033_spatula_lateralno3-right
+    id: 23
+    hierarchyRelation: 0
+  - label: obj_000002_powerno3-bottom
+    id: 24
+    hierarchyRelation: 0
+  - label: obj_000014_pinch3
+    id: 25
+    hierarchyRelation: 0
+  - label: obj_000014_powerno3-bottom
+    id: 26
+    hierarchyRelation: 0
+  - label: 029_plate_objpart
+    id: 27
+    hierarchyRelation: 0
+  - label: obj_000018_objpart
+    id: 28
+    hierarchyRelation: 0
+  - label: obj_000010_objpart
+    id: 29
+    hierarchyRelation: 0
+  - label: obj_000009_powerno3-right
+    id: 30
+    hierarchyRelation: 0
+  - label: 031_spoon_pinchno3
+    id: 31
+    hierarchyRelation: 0
+  - label: 018_plum_objpart
+    id: 32
+    hierarchyRelation: 0
+  - label: 033_spatula_pinchno3
+    id: 33
+    hierarchyRelation: 0
+  - label: 031_spoon_objpart
+    id: 34
+    hierarchyRelation: 0
+  - label: obj_000005_powerno3-right
+    id: 35
+    hierarchyRelation: 0
+  - label: obj_000012_objpart
+    id: 36
+    hierarchyRelation: 0
+  - label: obj_000011_pinchno3
+    id: 37
+    hierarchyRelation: 0
+  - label: obj_000012_pinch3
+    id: 38
+    hierarchyRelation: 0
+  - label: 033_spatula_objpart
+    id: 39
+    hierarchyRelation: 0
+  - label: obj_000018_pinchno3
+    id: 40
+    hierarchyRelation: 0
+  - label: obj_000009_powerno3-top
+    id: 41
+    hierarchyRelation: 0
+  - label: obj_000011_objpart
+    id: 42
+    hierarchyRelation: 0
+  - label: obj_000005_objpart
+    id: 43
+    hierarchyRelation: 0
+  - label: obj_000012_powerno3-left
+    id: 44
+    hierarchyRelation: 0
+  - label: 018_plum_powerno3
+    id: 45
+    hierarchyRelation: 0
+  - label: obj_000010_pinch3
+    id: 46
+    hierarchyRelation: 0
+  - label: obj_000012_powerno3-right
+    id: 47
+    hierarchyRelation: 0
+  - label: 029_plate_lateralno3
+    id: 48
+    hierarchyRelation: 0
+  - label: red_wood_block_objpart
+    id: 49
+    hierarchyRelation: 0
+  - label: red_wood_block_pinch3
+    id: 50
+    hierarchyRelation: 0
+  - label: 001_chips_can_powerno3-bottom
+    id: 51
+    hierarchyRelation: 0
+  - label: 001_chips_can_powerno3-right
+    id: 52
+    hierarchyRelation: 0
+  - label: 001_chips_can_powerno3-top
+    id: 53
+    hierarchyRelation: 0
+  autoAssignIds: 1
+  startingLabelId: 1

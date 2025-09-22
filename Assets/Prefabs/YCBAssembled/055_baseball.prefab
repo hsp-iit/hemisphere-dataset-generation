@@ -1,0 +1,159 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7889437717932049366
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5618752167292208322}
+  m_Layer: 0
+  m_Name: 055_baseball
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5618752167292208322
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7889437717932049366}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 9077367105521239924}
+  - {fileID: 1977191544913700296}
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &808812109660861570
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 5618752167292208322}
+    m_Modifications:
+    - target: {fileID: 8556895495043576822, guid: f2fb97f1e172e13e3b9671aa796c9dc7, type: 3}
+      propertyPath: m_RootOrder
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8556895495043576822, guid: f2fb97f1e172e13e3b9671aa796c9dc7, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8556895495043576822, guid: f2fb97f1e172e13e3b9671aa796c9dc7, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8556895495043576822, guid: f2fb97f1e172e13e3b9671aa796c9dc7, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8556895495043576822, guid: f2fb97f1e172e13e3b9671aa796c9dc7, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8556895495043576822, guid: f2fb97f1e172e13e3b9671aa796c9dc7, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8556895495043576822, guid: f2fb97f1e172e13e3b9671aa796c9dc7, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8556895495043576822, guid: f2fb97f1e172e13e3b9671aa796c9dc7, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8556895495043576822, guid: f2fb97f1e172e13e3b9671aa796c9dc7, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8556895495043576822, guid: f2fb97f1e172e13e3b9671aa796c9dc7, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8556895495043576822, guid: f2fb97f1e172e13e3b9671aa796c9dc7, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9046574627203459404, guid: f2fb97f1e172e13e3b9671aa796c9dc7, type: 3}
+      propertyPath: m_Name
+      value: 055_baseball_objpart
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f2fb97f1e172e13e3b9671aa796c9dc7, type: 3}
+--- !u!4 &9077367105521239924 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8556895495043576822, guid: f2fb97f1e172e13e3b9671aa796c9dc7, type: 3}
+  m_PrefabInstance: {fileID: 808812109660861570}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &808812111260082602
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 5618752167292208322}
+    m_Modifications:
+    - target: {fileID: 1173503711369774178, guid: cc381bf5eada7e52483d5c4100ab1df5, type: 3}
+      propertyPath: m_RootOrder
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1173503711369774178, guid: cc381bf5eada7e52483d5c4100ab1df5, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1173503711369774178, guid: cc381bf5eada7e52483d5c4100ab1df5, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1173503711369774178, guid: cc381bf5eada7e52483d5c4100ab1df5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1173503711369774178, guid: cc381bf5eada7e52483d5c4100ab1df5, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1173503711369774178, guid: cc381bf5eada7e52483d5c4100ab1df5, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1173503711369774178, guid: cc381bf5eada7e52483d5c4100ab1df5, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1173503711369774178, guid: cc381bf5eada7e52483d5c4100ab1df5, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1173503711369774178, guid: cc381bf5eada7e52483d5c4100ab1df5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1173503711369774178, guid: cc381bf5eada7e52483d5c4100ab1df5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1173503711369774178, guid: cc381bf5eada7e52483d5c4100ab1df5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1946346433598463704, guid: cc381bf5eada7e52483d5c4100ab1df5, type: 3}
+      propertyPath: m_Name
+      value: 055_baseball_powerno3
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: cc381bf5eada7e52483d5c4100ab1df5, type: 3}
+--- !u!4 &1977191544913700296 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1173503711369774178, guid: cc381bf5eada7e52483d5c4100ab1df5, type: 3}
+  m_PrefabInstance: {fileID: 808812111260082602}
+  m_PrefabAsset: {fileID: 0}
